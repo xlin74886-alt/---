@@ -1,0 +1,113 @@
+/* jsMind 深色主题样式 */
+.jsmind-inner {
+    background-color: rgb(17, 24, 39) !important;
+    overflow: hidden !important;
+}
+
+.jsmind-inner::-webkit-scrollbar {
+    display: none !important;
+}
+
+.jsmind-inner {
+    -ms-overflow-style: none !important;  /* IE and Edge */
+    scrollbar-width: none !important;  /* Firefox */
+}
+
+canvas.jsmind {
+    background-color: rgb(17, 24, 39) !important;
+}
+
+jmnode {
+    background-color: rgb(31, 41, 55) !important;
+    border: 1px solid rgb(75, 85, 99) !important;
+    border-radius: 6px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2) !important;
+    transition: all 0.2s ease !important;
+    color: rgb(229, 231, 235) !important;
+    font-size: 14px !important;
+    padding: 8px 12px !important;
+    font-weight: 500 !important;
+    white-space: normal !important;
+    word-wrap: break-word !important;
+    max-width: 300px !important;
+    min-width: 100px !important;
+    text-align: left !important;
+}
+
+jmnode:hover {
+    background-color: rgb(55, 65, 81) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3) !important;
+}
+
+jmnode.selected {
+    background-color: rgb(59, 130, 246) !important;
+    border-color: rgb(96, 165, 250) !important;
+}
+
+jmexpander {
+    color: rgb(156, 163, 175) !important;
+    font-size: 16px !important;
+    transition: transform 0.2s ease !important;
+    cursor: pointer !important;
+}
+
+jmexpander:hover {
+    color: rgb(229, 231, 235) !important;
+}
+
+jmexpander.expanded {
+    transform: rotate(90deg) !important;
+}
+
+/* 连接线样式 */
+.jsmind-connection {
+    stroke: rgb(107, 114, 128) !important;
+    stroke-width: 2px !important;
+}
+
+.jsmind-connection:hover {
+    stroke: rgb(156, 163, 175) !important;
+    stroke-width: 3px !important;
+}
+
+.jsmind-connection.selected {
+    stroke: rgb(59, 130, 246) !important;
+    stroke-width: 3px !important;
+}
+
+.jsmind-connection .jsmind-connection-line {
+    stroke: rgb(107, 114, 128) !important;
+}
+
+.jsmind-connection .jsmind-connection-arrow {
+    fill: rgb(107, 114, 128) !important;
+}
+
+.jsmind-connection:hover .jsmind-connection-line,
+.jsmind-connection:hover .jsmind-connection-arrow {
+    stroke: rgb(156, 163, 175) !important;
+    fill: rgb(156, 163, 175) !important;
+}
+
+.jsmind-connection.selected .jsmind-connection-line,
+.jsmind-connection.selected .jsmind-connection-arrow {
+    stroke: rgb(59, 130, 246) !important;
+    fill: rgb(59, 130, 246) !important;
+}
+
+/* 添加平滑过渡效果 */
+jmnode,
+.jsmind-connection,
+.jsmind-connection-line,
+.jsmind-connection-arrow {
+    transition: all 0.2s ease !important;
+}
+
+/* 根节点特殊样式 */
+jmnode.root {
+    background-color: rgb(59, 130, 246) !important;
+    border-color: rgb(96, 165, 250) !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+} 

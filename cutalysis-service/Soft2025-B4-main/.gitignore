@@ -1,0 +1,9 @@
+old/
+user_data/
+example/
+test*
+test/user_data/uploads/*.mp4
+user_data/uploads/*.mov
+.vscode
+.idea
+dump.rdb
